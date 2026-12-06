@@ -18,7 +18,7 @@
         <rect x="220" y="18" width="158" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="231" cy="29.5" r="3" fill="#F1E05A"/>
         <text class="p-name" x="240" y="33.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">JavaScript</text>
-        <text class="p-cnt" x="368" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">17 repos</text>
+        <text class="p-cnt" x="368" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">18 repos</text>
       </g>
       <g class="sp-item sp-item-0-1">
         <style>/*<![CDATA[*/
@@ -29,7 +29,7 @@
         <rect x="384" y="18" width="118" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="395" cy="29.5" r="3" fill="#3B82F6"/>
         <text class="p-name" x="404" y="33.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">CSS3</text>
-        <text class="p-cnt" x="492" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">16 repos</text>
+        <text class="p-cnt" x="492" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">17 repos</text>
       </g>
       <g class="sp-item sp-item-0-2">
         <style>/*<![CDATA[*/
@@ -40,7 +40,7 @@
         <rect x="508" y="18" width="125" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="519" cy="29.5" r="3" fill="#61DAFB"/>
         <text class="p-name" x="528" y="33.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">React</text>
-        <text class="p-cnt" x="623" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">15 repos</text>
+        <text class="p-cnt" x="623" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">16 repos</text>
       </g>
       <g class="sp-item sp-item-0-3">
         <style>/*<![CDATA[*/
@@ -51,7 +51,7 @@
         <rect x="639" y="18" width="158" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="650" cy="29.5" r="3" fill="#3178C6"/>
         <text class="p-name" x="659" y="33.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">TypeScript</text>
-        <text class="p-cnt" x="787" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">14 repos</text>
+        <text class="p-cnt" x="787" y="33.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">15 repos</text>
       </g>
       <g class="sp-item sp-item-0-4">
         <style>/*<![CDATA[*/
@@ -62,39 +62,39 @@
         <rect x="220" y="47" width="172" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="231" cy="58.5" r="3" fill="#38BDF8"/>
         <text class="p-name" x="240" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Tailwind CSS</text>
-        <text class="p-cnt" x="382" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">14 repos</text>
+        <text class="p-cnt" x="382" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">15 repos</text>
       </g>
       <g class="sp-item sp-item-0-5">
         <style>/*<![CDATA[*/
-          .sp-item-0-5:hover rect { stroke: #A855F7; fill: #A855F7; fill-opacity: 0.14; }
-          .sp-item-0-5:hover .p-name { fill: #A855F7; }
+          .sp-item-0-5:hover rect { stroke: #F97316; fill: #F97316; fill-opacity: 0.14; }
+          .sp-item-0-5:hover .p-name { fill: #F97316; }
           .sp-item-0-5:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="398" y="47" width="118" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="409" cy="58.5" r="3" fill="#A855F7"/>
-        <text class="p-name" x="418" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Vite</text>
-        <text class="p-cnt" x="506" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">12 repos</text>
+        <rect x="398" y="47" width="125" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="409" cy="58.5" r="3" fill="#F97316"/>
+        <text class="p-name" x="418" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">HTML5</text>
+        <text class="p-cnt" x="513" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">13 repos</text>
       </g>
       <g class="sp-item sp-item-0-6">
         <style>/*<![CDATA[*/
-          .sp-item-0-6:hover rect { stroke: #F97316; fill: #F97316; fill-opacity: 0.14; }
-          .sp-item-0-6:hover .p-name { fill: #F97316; }
+          .sp-item-0-6:hover rect { stroke: #FB923C; fill: #FB923C; fill-opacity: 0.14; }
+          .sp-item-0-6:hover .p-name { fill: #FB923C; }
           .sp-item-0-6:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="522" y="47" width="125" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="533" cy="58.5" r="3" fill="#F97316"/>
-        <text class="p-name" x="542" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">HTML5</text>
-        <text class="p-cnt" x="637" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">12 repos</text>
+        <rect x="529" y="47" width="131" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="540" cy="58.5" r="3" fill="#FB923C"/>
+        <text class="p-name" x="549" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Lucide</text>
+        <text class="p-cnt" x="650" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">13 repos</text>
       </g>
       <g class="sp-item sp-item-0-7">
         <style>/*<![CDATA[*/
-          .sp-item-0-7:hover rect { stroke: #FB923C; fill: #FB923C; fill-opacity: 0.14; }
-          .sp-item-0-7:hover .p-name { fill: #FB923C; }
+          .sp-item-0-7:hover rect { stroke: #A855F7; fill: #A855F7; fill-opacity: 0.14; }
+          .sp-item-0-7:hover .p-name { fill: #A855F7; }
           .sp-item-0-7:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="653" y="47" width="131" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="664" cy="58.5" r="3" fill="#FB923C"/>
-        <text class="p-name" x="673" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Lucide</text>
+        <rect x="666" y="47" width="118" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="677" cy="58.5" r="3" fill="#A855F7"/>
+        <text class="p-name" x="686" y="62.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Vite</text>
         <text class="p-cnt" x="774" y="62.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">12 repos</text>
       </g>
       <g class="sp-item sp-item-0-8">
@@ -121,25 +121,25 @@
       </g>
       <g class="sp-item sp-item-0-10">
         <style>/*<![CDATA[*/
-          .sp-item-0-10:hover rect { stroke: #FF4154; fill: #FF4154; fill-opacity: 0.14; }
-          .sp-item-0-10:hover .p-name { fill: #FF4154; }
+          .sp-item-0-10:hover rect { stroke: #FFFFFF; fill: #FFFFFF; fill-opacity: 0.14; }
+          .sp-item-0-10:hover .p-name { fill: #FFFFFF; }
           .sp-item-0-10:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="537" y="76" width="179" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="548" cy="87.5" r="3" fill="#FF4154"/>
-        <text class="p-name" x="557" y="91.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">TanStack Query</text>
-        <text class="p-cnt" x="706" y="91.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
+        <rect x="537" y="76" width="132" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="548" cy="87.5" r="3" fill="#FFFFFF"/>
+        <text class="p-name" x="557" y="91.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Next.js</text>
+        <text class="p-cnt" x="659" y="91.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
       </g>
       <g class="sp-item sp-item-0-11">
         <style>/*<![CDATA[*/
-          .sp-item-0-11:hover rect { stroke: #FFFFFF; fill: #FFFFFF; fill-opacity: 0.14; }
-          .sp-item-0-11:hover .p-name { fill: #FFFFFF; }
+          .sp-item-0-11:hover rect { stroke: #FF4154; fill: #FF4154; fill-opacity: 0.14; }
+          .sp-item-0-11:hover .p-name { fill: #FF4154; }
           .sp-item-0-11:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="722" y="76" width="132" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="733" cy="87.5" r="3" fill="#FFFFFF"/>
-        <text class="p-name" x="742" y="91.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Next.js</text>
-        <text class="p-cnt" x="844" y="91.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">3 repos</text>
+        <rect x="675" y="76" width="179" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="686" cy="87.5" r="3" fill="#FF4154"/>
+        <text class="p-name" x="695" y="91.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">TanStack Query</text>
+        <text class="p-cnt" x="844" y="91.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
       </g>
       <g class="sp-item sp-item-0-12">
         <style>/*<![CDATA[*/
@@ -176,7 +176,7 @@
         <rect x="404" y="156" width="139" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="415" cy="167.5" r="3" fill="#FFFFFF"/>
         <text class="p-name" x="424" y="171.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Three.js</text>
-        <text class="p-cnt" x="533" y="171.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
+        <text class="p-cnt" x="533" y="171.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">6 repos</text>
       </g>
       <g class="sp-item sp-item-1-2">
         <style>/*<![CDATA[*/
@@ -187,29 +187,29 @@
         <rect x="549" y="156" width="119" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="560" cy="167.5" r="3" fill="#EF4444"/>
         <text class="p-name" x="569" y="171.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">WebGL</text>
-        <text class="p-cnt" x="658" y="171.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
+        <text class="p-cnt" x="658" y="171.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">6 repos</text>
       </g>
       <g class="sp-item sp-item-1-3">
         <style>/*<![CDATA[*/
-          .sp-item-1-3:hover rect { stroke: #22D3EE; fill: #22D3EE; fill-opacity: 0.14; }
-          .sp-item-1-3:hover .p-name { fill: #22D3EE; }
+          .sp-item-1-3:hover rect { stroke: #88CE02; fill: #88CE02; fill-opacity: 0.14; }
+          .sp-item-1-3:hover .p-name { fill: #88CE02; }
           .sp-item-1-3:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="674" y="156" width="139" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="685" cy="167.5" r="3" fill="#22D3EE"/>
-        <text class="p-name" x="694" y="171.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Recharts</text>
-        <text class="p-cnt" x="803" y="171.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
+        <rect x="674" y="156" width="112" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="685" cy="167.5" r="3" fill="#88CE02"/>
+        <text class="p-name" x="694" y="171.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">GSAP</text>
+        <text class="p-cnt" x="776" y="171.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
       </g>
       <g class="sp-item sp-item-1-4">
         <style>/*<![CDATA[*/
-          .sp-item-1-4:hover rect { stroke: #88CE02; fill: #88CE02; fill-opacity: 0.14; }
-          .sp-item-1-4:hover .p-name { fill: #88CE02; }
+          .sp-item-1-4:hover rect { stroke: #22D3EE; fill: #22D3EE; fill-opacity: 0.14; }
+          .sp-item-1-4:hover .p-name { fill: #22D3EE; }
           .sp-item-1-4:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="220" y="185" width="112" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="231" cy="196.5" r="3" fill="#88CE02"/>
-        <text class="p-name" x="240" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">GSAP</text>
-        <text class="p-cnt" x="322" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
+        <rect x="220" y="185" width="139" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="231" cy="196.5" r="3" fill="#22D3EE"/>
+        <text class="p-name" x="240" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Recharts</text>
+        <text class="p-cnt" x="349" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
       </g>
       <g class="sp-item sp-item-1-5">
         <style>/*<![CDATA[*/
@@ -217,10 +217,10 @@
           .sp-item-1-5:hover .p-name { fill: #38BDF8; }
           .sp-item-1-5:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="338" y="185" width="199" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="349" cy="196.5" r="3" fill="#38BDF8"/>
-        <text class="p-name" x="358" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">React Three Fiber</text>
-        <text class="p-cnt" x="527" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">3 repos</text>
+        <rect x="365" y="185" width="199" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="376" cy="196.5" r="3" fill="#38BDF8"/>
+        <text class="p-name" x="385" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">React Three Fiber</text>
+        <text class="p-cnt" x="554" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
       </g>
       <g class="sp-item sp-item-1-6">
         <style>/*<![CDATA[*/
@@ -228,10 +228,10 @@
           .sp-item-1-6:hover .p-name { fill: #F472B6; }
           .sp-item-1-6:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="543" y="185" width="119" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="554" cy="196.5" r="3" fill="#F472B6"/>
-        <text class="p-name" x="563" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Lenis</text>
-        <text class="p-cnt" x="652" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">3 repos</text>
+        <rect x="570" y="185" width="119" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="581" cy="196.5" r="3" fill="#F472B6"/>
+        <text class="p-name" x="590" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Lenis</text>
+        <text class="p-cnt" x="679" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">3 repos</text>
       </g>
       <g class="sp-item sp-item-1-7">
         <style>/*<![CDATA[*/
@@ -239,10 +239,10 @@
           .sp-item-1-7:hover .p-name { fill: #6366F1; }
           .sp-item-1-7:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="668" y="185" width="120" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="679" cy="196.5" r="3" fill="#6366F1"/>
-        <text class="p-name" x="688" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Swiper</text>
-        <text class="p-cnt" x="778" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">1 repo</text>
+        <rect x="695" y="185" width="120" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="706" cy="196.5" r="3" fill="#6366F1"/>
+        <text class="p-name" x="715" y="200.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Swiper</text>
+        <text class="p-cnt" x="805" y="200.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">1 repo</text>
       </g>
       <g class="sp-item sp-item-1-8">
         <style>/*<![CDATA[*/
@@ -290,7 +290,7 @@
         <rect x="503" y="265" width="105" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="514" cy="276.5" r="3" fill="#60A5FA"/>
         <text class="p-name" x="523" y="280.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Zod</text>
-        <text class="p-cnt" x="598" y="280.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
+        <text class="p-cnt" x="598" y="280.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">6 repos</text>
       </g>
       <g class="sp-item sp-item-2-3">
         <style>/*<![CDATA[*/
@@ -393,7 +393,7 @@
         <rect x="220" y="374" width="131" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="231" cy="385.5" r="3" fill="#FFFFFF"/>
         <text class="p-name" x="240" y="389.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Vercel</text>
-        <text class="p-cnt" x="341" y="389.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">13 repos</text>
+        <text class="p-cnt" x="341" y="389.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">14 repos</text>
       </g>
       <g class="sp-item sp-item-3-1">
         <style>/*<![CDATA[*/
@@ -500,7 +500,7 @@
         <rect x="357" y="505" width="138" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
         <circle cx="368" cy="516.5" r="3" fill="#FB923C"/>
         <text class="p-name" x="377" y="520.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">PostCSS</text>
-        <text class="p-cnt" x="485" y="520.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">10 repos</text>
+        <text class="p-cnt" x="485" y="520.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">11 repos</text>
       </g>
       <g class="sp-item sp-item-5-2">
         <style>/*<![CDATA[*/
@@ -536,5 +536,5 @@
         <text class="p-cnt" x="396" y="549.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">3 repos</text>
       </g>
     <line x1="1" y1="571" x2="899" y2="571" stroke="#1F2229" stroke-width="1"/>
-  <text x="450" y="597" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="middle">Auto-detected from 284 dependency signals · Hover any technology to illuminate brand color</text>
+  <text x="450" y="597" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="middle">Auto-detected from 299 dependency signals · Hover any technology to illuminate brand color</text>
 </svg>

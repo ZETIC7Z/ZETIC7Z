@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-06T03:48:42.139Z",
+  "syncedAt": "2026-12-06T13:11:47.947Z",
   "metrics": {
-    "publicRepos": 49,
-    "originals": 17,
+    "publicRepos": 50,
+    "originals": 18,
     "contributions": 2434,
     "commits": 2378,
     "stars": 0,
@@ -15,76 +15,76 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 41.7310297063015
+      "pct": 54.55135059285213
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 31.318151051181086
+      "pct": 23.685974896225744
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 18.836010347020483
+      "pct": 15.56259626832909
     },
     {
       "name": "NSIS",
       "color": "#8b949e",
-      "pct": 4.271637726381659
+      "pct": 3.21666516149765
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 2.0706158550512663
+      "pct": 1.5592328541001799
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 1.3936577696101047
+      "pct": 1.1388595586495165
     },
     {
       "name": "Other (15)",
       "color": "#6e7681",
-      "pct": 0.3788975444539017
+      "pct": 0.2853206683456887
     }
   ],
   "technologies": {
-    "JavaScript": 17,
-    "CSS3": 16,
-    "React": 15,
-    "TypeScript": 14,
-    "Tailwind CSS": 14,
-    "Vercel": 13,
+    "JavaScript": 18,
+    "CSS3": 17,
+    "React": 16,
+    "TypeScript": 15,
+    "Tailwind CSS": 15,
+    "Vercel": 14,
+    "HTML5": 13,
+    "Lucide": 13,
     "Vite": 12,
-    "HTML5": 12,
-    "Lucide": 12,
+    "PostCSS": 11,
     "Framer Motion": 11,
     "ESLint": 11,
-    "PostCSS": 10,
     "React Router": 9,
     "Playwright": 8,
     "Node.js": 8,
     "PWA": 7,
+    "Three.js": 6,
+    "WebGL": 6,
+    "Zod": 6,
     "Radix UI": 6,
     "JWT Auth": 6,
-    "Three.js": 5,
-    "WebGL": 5,
+    "GSAP": 5,
     "Recharts": 5,
-    "Zod": 5,
     "Vitest": 5,
+    "Next.js": 4,
+    "React Three Fiber": 4,
     "Supabase": 4,
-    "GSAP": 4,
     "TanStack Query": 4,
     "Express": 4,
     "MongoDB": 4,
     "PostgreSQL": 3,
     "Android": 3,
-    "React Three Fiber": 3,
     "Lenis": 3,
     "Python": 3,
     "Testing Library": 3,
     "Docker": 3,
-    "Next.js": 3,
     "Cheerio": 2,
     "GitHub Actions": 2,
     "Zustand": 2,
@@ -97,6 +97,28 @@
     "FFmpeg": 1
   },
   "repositories": [
+    {
+      "name": "james-gholson",
+      "pushedAt": "2026-12-06T00:48:01Z",
+      "language": "JavaScript",
+      "tech": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "Lucide",
+        "Three.js",
+        "WebGL",
+        "React Three Fiber",
+        "GSAP",
+        "Zod",
+        "Vercel",
+        "PostCSS"
+      ]
+    },
     {
       "name": "RESTO-POS",
       "pushedAt": "2026-11-27T03:38:27Z",
