@@ -1,79 +1,79 @@
 {
-  "syncedAt": "2026-12-09T02:27:16.309Z",
+  "syncedAt": "2026-12-09T16:21:27.559Z",
   "metrics": {
-    "publicRepos": 50,
-    "originals": 18,
-    "contributions": 2434,
+    "publicRepos": 51,
+    "originals": 19,
+    "contributions": 2435,
     "commits": 2378,
     "stars": 0,
     "followers": 2,
     "yearsActive": 1,
     "techCount": 46,
-    "syncedLabel": "Dec 9, 2026"
+    "syncedLabel": "Dec 10, 2026"
   },
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 54.55135059285213
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "pct": 23.685974896225744
+      "pct": 55.97523569396793
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 15.56259626832909
+      "pct": 20.316182184309074
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "pct": 18.784913447481465
     },
     {
       "name": "NSIS",
       "color": "#8b949e",
-      "pct": 3.21666516149765
+      "pct": 2.549529589647157
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 1.5592328541001799
+      "pct": 1.2358483395354487
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 1.1388595586495165
+      "pct": 0.9121455139070008
     },
     {
       "name": "Other (15)",
       "color": "#6e7681",
-      "pct": 0.2853206683456887
+      "pct": 0.22614523115192692
     }
   ],
   "technologies": {
-    "JavaScript": 18,
-    "CSS3": 17,
-    "React": 16,
-    "TypeScript": 15,
-    "Tailwind CSS": 15,
-    "Vercel": 14,
-    "HTML5": 13,
-    "Lucide": 13,
+    "JavaScript": 19,
+    "CSS3": 18,
+    "React": 17,
+    "TypeScript": 16,
+    "Tailwind CSS": 16,
+    "Vercel": 15,
+    "HTML5": 14,
+    "Lucide": 14,
+    "PostCSS": 12,
     "Vite": 12,
-    "PostCSS": 11,
     "Framer Motion": 11,
     "ESLint": 11,
     "React Router": 9,
     "Playwright": 8,
     "Node.js": 8,
+    "Zod": 7,
     "PWA": 7,
     "Three.js": 6,
     "WebGL": 6,
-    "Zod": 6,
     "Radix UI": 6,
     "JWT Auth": 6,
+    "Next.js": 5,
     "GSAP": 5,
     "Recharts": 5,
     "Vitest": 5,
-    "Next.js": 4,
     "React Three Fiber": 4,
     "Supabase": 4,
     "TanStack Query": 4,
@@ -97,6 +97,24 @@
     "FFmpeg": 1
   },
   "repositories": [
+    {
+      "name": "Colin-s-browning-web",
+      "pushedAt": "2026-12-09T16:11:39Z",
+      "language": "JavaScript",
+      "tech": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "Lucide",
+        "Zod",
+        "Vercel",
+        "PostCSS"
+      ]
+    },
     {
       "name": "james-gholson",
       "pushedAt": "2026-12-06T00:48:01Z",
