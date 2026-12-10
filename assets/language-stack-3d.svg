@@ -14,9 +14,9 @@
       </feMerge>
     </filter>
     <linearGradient id="neonBarGrad_1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9C2C10"/>
-      <stop offset="55%" stop-color="#E34C26"/>
-      <stop offset="100%" stop-color="#FF8566"/>
+      <stop offset="0%" stop-color="#1D4B87"/>
+      <stop offset="55%" stop-color="#3178C6"/>
+      <stop offset="100%" stop-color="#69B0FF"/>
     </linearGradient>
     <filter id="neonGlow_1" x="-15%" y="-120%" width="130%" height="340%">
       <feGaussianBlur in="SourceGraphic" stdDeviation="3.8" result="blur"/>
@@ -26,9 +26,9 @@
       </feMerge>
     </filter>
     <linearGradient id="neonBarGrad_2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1D4B87"/>
-      <stop offset="55%" stop-color="#3178C6"/>
-      <stop offset="100%" stop-color="#69B0FF"/>
+      <stop offset="0%" stop-color="#9C2C10"/>
+      <stop offset="55%" stop-color="#E34C26"/>
+      <stop offset="100%" stop-color="#FF8566"/>
     </linearGradient>
     <filter id="neonGlow_2" x="-15%" y="-120%" width="130%" height="340%">
       <feGaussianBlur in="SourceGraphic" stdDeviation="3.8" result="blur"/>
@@ -107,21 +107,21 @@
     </g>
     <g class="c-pill c-pill-1">
       <style>/*<![CDATA[*/
-        .c-pill-1:hover rect { stroke: #E34C26; fill: #E34C26; fill-opacity: 0.14; }
-        .c-pill-1:hover text { fill: #FF8566; }
+        .c-pill-1:hover rect { stroke: #3178C6; fill: #3178C6; fill-opacity: 0.14; }
+        .c-pill-1:hover text { fill: #69B0FF; }
       /*]]>*/</style>
-      <rect x="136" y="46" width="61" height="24" rx="12" fill="#15181E" stroke="#232732" stroke-width="1"/>
-      <circle cx="148" cy="58" r="3.5" fill="#E34C26"/>
-      <text x="157" y="62" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#E5E7EB">HTML</text>
+      <rect x="136" y="46" width="104" height="24" rx="12" fill="#15181E" stroke="#232732" stroke-width="1"/>
+      <circle cx="148" cy="58" r="3.5" fill="#3178C6"/>
+      <text x="157" y="62" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#E5E7EB">TypeScript</text>
     </g>
     <g class="c-pill c-pill-2">
       <style>/*<![CDATA[*/
-        .c-pill-2:hover rect { stroke: #3178C6; fill: #3178C6; fill-opacity: 0.14; }
-        .c-pill-2:hover text { fill: #69B0FF; }
+        .c-pill-2:hover rect { stroke: #E34C26; fill: #E34C26; fill-opacity: 0.14; }
+        .c-pill-2:hover text { fill: #FF8566; }
       /*]]>*/</style>
-      <rect x="205" y="46" width="104" height="24" rx="12" fill="#15181E" stroke="#232732" stroke-width="1"/>
-      <circle cx="217" cy="58" r="3.5" fill="#3178C6"/>
-      <text x="226" y="62" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#E5E7EB">TypeScript</text>
+      <rect x="248" y="46" width="61" height="24" rx="12" fill="#15181E" stroke="#232732" stroke-width="1"/>
+      <circle cx="260" cy="58" r="3.5" fill="#E34C26"/>
+      <text x="269" y="62" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#E5E7EB">HTML</text>
     </g>
     <g class="c-pill c-pill-3">
       <style>/*<![CDATA[*/
@@ -199,79 +199,79 @@
     <g>
       <circle cx="30" cy="142" r="4.8" fill="#F1E05A" filter="url(#neonGlow_0)"/>
       <text x="44" y="146" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">JavaScript</text>
-      <text x="290" y="146" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F5E56B" text-anchor="end">56.0%</text>
+      <text x="290" y="146" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F5E56B" text-anchor="end">58.2%</text>
 
       <!-- Recessed Dark Track -->
       <rect x="308" y="136" width="564" height="10" rx="5" fill="#090A0E" stroke="#1F2229" stroke-width="1"/>
 
       <!-- Solid Neon Glow Fill Bar (Clean Smooth Sweep + Pulsing Outer Glow, ZERO Diagonal Stripes) -->
       <rect x="308" y="136" width="0" height="10" rx="5" fill="url(#neonBarGrad_0)" filter="url(#neonGlow_0)">
-        <animate attributeName="width" from="0" to="315.7" dur="1.35s" begin="0.14s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="width" from="0" to="328.0" dur="1.35s" begin="0.14s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.86;1;0.86" dur="2.4s" begin="0.14s" repeatCount="indefinite"/>
       </rect>
       <circle cx="308" cy="141" r="3.6" fill="#FFFFFF" opacity="0.88" filter="url(#neonGlow_0)">
-        <animate attributeName="cx" from="308" to="621.7" dur="1.35s" begin="0.14s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="cx" from="308" to="634.0" dur="1.35s" begin="0.14s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.95;0.45;0.95" dur="1.7s" repeatCount="indefinite"/>
       </circle>
     </g>
     <g>
-      <circle cx="30" cy="180" r="4.8" fill="#E34C26" filter="url(#neonGlow_1)"/>
-      <text x="44" y="184" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">HTML</text>
-      <text x="290" y="184" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F26B49" text-anchor="end">20.3%</text>
+      <circle cx="30" cy="180" r="4.8" fill="#3178C6" filter="url(#neonGlow_1)"/>
+      <text x="44" y="184" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">TypeScript</text>
+      <text x="290" y="184" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#5B9EEB" text-anchor="end">19.5%</text>
 
       <!-- Recessed Dark Track -->
       <rect x="308" y="174" width="564" height="10" rx="5" fill="#090A0E" stroke="#1F2229" stroke-width="1"/>
 
       <!-- Solid Neon Glow Fill Bar (Clean Smooth Sweep + Pulsing Outer Glow, ZERO Diagonal Stripes) -->
       <rect x="308" y="174" width="0" height="10" rx="5" fill="url(#neonBarGrad_1)" filter="url(#neonGlow_1)">
-        <animate attributeName="width" from="0" to="114.6" dur="1.35s" begin="0.23s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="width" from="0" to="110.1" dur="1.35s" begin="0.23s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.86;1;0.86" dur="2.4s" begin="0.23s" repeatCount="indefinite"/>
       </rect>
       <circle cx="308" cy="179" r="3.6" fill="#FFFFFF" opacity="0.88" filter="url(#neonGlow_1)">
-        <animate attributeName="cx" from="308" to="420.6" dur="1.35s" begin="0.23s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="cx" from="308" to="416.1" dur="1.35s" begin="0.23s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.95;0.45;0.95" dur="1.7s" repeatCount="indefinite"/>
       </circle>
     </g>
     <g>
-      <circle cx="30" cy="218" r="4.8" fill="#3178C6" filter="url(#neonGlow_2)"/>
-      <text x="44" y="222" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">TypeScript</text>
-      <text x="290" y="222" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#5B9EEB" text-anchor="end">18.8%</text>
+      <circle cx="30" cy="218" r="4.8" fill="#E34C26" filter="url(#neonGlow_2)"/>
+      <text x="44" y="222" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">HTML</text>
+      <text x="290" y="222" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F26B49" text-anchor="end">17.2%</text>
 
       <!-- Recessed Dark Track -->
       <rect x="308" y="212" width="564" height="10" rx="5" fill="#090A0E" stroke="#1F2229" stroke-width="1"/>
 
       <!-- Solid Neon Glow Fill Bar (Clean Smooth Sweep + Pulsing Outer Glow, ZERO Diagonal Stripes) -->
       <rect x="308" y="212" width="0" height="10" rx="5" fill="url(#neonBarGrad_2)" filter="url(#neonGlow_2)">
-        <animate attributeName="width" from="0" to="105.9" dur="1.35s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="width" from="0" to="97.0" dur="1.35s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.86;1;0.86" dur="2.4s" begin="0.32s" repeatCount="indefinite"/>
       </rect>
       <circle cx="308" cy="217" r="3.6" fill="#FFFFFF" opacity="0.88" filter="url(#neonGlow_2)">
-        <animate attributeName="cx" from="308" to="411.9" dur="1.35s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="cx" from="308" to="403.0" dur="1.35s" begin="0.32s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.95;0.45;0.95" dur="1.7s" repeatCount="indefinite"/>
       </circle>
     </g>
     <g>
       <circle cx="30" cy="256" r="4.8" fill="#9CA3AF" filter="url(#neonGlow_3)"/>
       <text x="44" y="260" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">NSIS</text>
-      <text x="290" y="260" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#D1D5DB" text-anchor="end">2.5%</text>
+      <text x="290" y="260" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#D1D5DB" text-anchor="end">2.6%</text>
 
       <!-- Recessed Dark Track -->
       <rect x="308" y="250" width="564" height="10" rx="5" fill="#090A0E" stroke="#1F2229" stroke-width="1"/>
 
       <!-- Solid Neon Glow Fill Bar (Clean Smooth Sweep + Pulsing Outer Glow, ZERO Diagonal Stripes) -->
       <rect x="308" y="250" width="0" height="10" rx="5" fill="url(#neonBarGrad_3)" filter="url(#neonGlow_3)">
-        <animate attributeName="width" from="0" to="14.4" dur="1.35s" begin="0.41s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="width" from="0" to="14.9" dur="1.35s" begin="0.41s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.86;1;0.86" dur="2.4s" begin="0.41s" repeatCount="indefinite"/>
       </rect>
       <circle cx="308" cy="255" r="3.6" fill="#FFFFFF" opacity="0.88" filter="url(#neonGlow_3)">
-        <animate attributeName="cx" from="308" to="320.4" dur="1.35s" begin="0.41s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+        <animate attributeName="cx" from="308" to="320.9" dur="1.35s" begin="0.41s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
         <animate attributeName="opacity" values="0.95;0.45;0.95" dur="1.7s" repeatCount="indefinite"/>
       </circle>
     </g>
     <g>
       <circle cx="30" cy="294" r="4.8" fill="#3572A5" filter="url(#neonGlow_4)"/>
       <text x="44" y="298" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">Python</text>
-      <text x="290" y="298" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#60A5FA" text-anchor="end">1.2%</text>
+      <text x="290" y="298" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#60A5FA" text-anchor="end">1.3%</text>
 
       <!-- Recessed Dark Track -->
       <rect x="308" y="288" width="564" height="10" rx="5" fill="#090A0E" stroke="#1F2229" stroke-width="1"/>
@@ -289,7 +289,7 @@
     <g>
       <circle cx="30" cy="332" r="4.8" fill="#7C5295" filter="url(#neonGlow_5)"/>
       <text x="44" y="336" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F4F6">CSS</text>
-      <text x="290" y="336" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#A78BFA" text-anchor="end">0.9%</text>
+      <text x="290" y="336" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#A78BFA" text-anchor="end">1.0%</text>
 
       <!-- Recessed Dark Track -->
       <rect x="308" y="326" width="564" height="10" rx="5" fill="#090A0E" stroke="#1F2229" stroke-width="1"/>
@@ -325,5 +325,5 @@
 
   <line x1="24" y1="424" x2="876" y2="424" stroke="#1F2229" stroke-width="1"/>
   <text x="24" y="445" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370">byte-weighted across 19 original repositories</text>
-  <text x="876" y="445" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="end">21 manifests scanned · 57.8MB code · forks excluded</text>
+  <text x="876" y="445" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="end">21 manifests scanned · 55.6MB code · forks excluded</text>
 </svg>
