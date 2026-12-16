@@ -1,51 +1,51 @@
 {
-  "syncedAt": "2026-12-16T07:57:15.656Z",
+  "syncedAt": "2026-12-16T18:49:52.695Z",
   "metrics": {
     "publicRepos": 52,
     "originals": 20,
-    "contributions": 2447,
-    "commits": 2388,
+    "contributions": 2449,
+    "commits": 2390,
     "stars": 0,
     "followers": 2,
     "yearsActive": 1,
     "techCount": 46,
-    "syncedLabel": "Dec 16, 2026"
+    "syncedLabel": "Dec 17, 2026"
   },
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 58.14354558825556
+      "pct": 61.641729897175324
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 19.509205420235055
+      "pct": 20.674288517582056
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 17.19095484132928
+      "pct": 12.219755306104917
     },
     {
       "name": "NSIS",
       "color": "#8b949e",
-      "pct": 2.644552714884311
+      "pct": 2.8024845015350923
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 1.2819094529340416
+      "pct": 1.3584646484825849
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 0.9687662242938269
+      "pct": 1.0266206129730666
     },
     {
       "name": "Other (15)",
       "color": "#6e7681",
-      "pct": 0.2610657580679249
+      "pct": 0.2766565161469567
     }
   ],
   "technologies": {
@@ -57,21 +57,21 @@
     "HTML5": 15,
     "Vercel": 15,
     "Lucide": 14,
-    "PostCSS": 12,
     "Vite": 12,
+    "PostCSS": 12,
     "Framer Motion": 11,
     "ESLint": 11,
     "React Router": 9,
     "Playwright": 8,
     "Node.js": 8,
-    "Zod": 7,
     "PWA": 7,
+    "Zod": 7,
     "Three.js": 6,
     "WebGL": 6,
     "Radix UI": 6,
     "JWT Auth": 6,
-    "Next.js": 5,
     "GSAP": 5,
+    "Next.js": 5,
     "Recharts": 5,
     "Vitest": 5,
     "React Three Fiber": 4,
@@ -79,10 +79,10 @@
     "TanStack Query": 4,
     "Express": 4,
     "MongoDB": 4,
-    "PostgreSQL": 3,
-    "Android": 3,
     "Lenis": 3,
     "Python": 3,
+    "Android": 3,
+    "PostgreSQL": 3,
     "Testing Library": 3,
     "Docker": 3,
     "Cheerio": 2,
@@ -97,6 +97,35 @@
     "FFmpeg": 1
   },
   "repositories": [
+    {
+      "name": "el-farm-cafe-and-restaurant",
+      "pushedAt": "2026-12-16T12:36:36Z",
+      "language": "JavaScript",
+      "tech": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS",
+        "React Router",
+        "HTML5",
+        "CSS3",
+        "Lucide",
+        "Three.js",
+        "WebGL",
+        "Swiper",
+        "React Three Fiber",
+        "GSAP",
+        "Framer Motion",
+        "Lenis",
+        "Python",
+        "Supabase",
+        "Vercel",
+        "Android",
+        "PWA",
+        "PostCSS"
+      ]
+    },
     {
       "name": "james-gholson",
       "pushedAt": "2026-12-15T00:22:24Z",
@@ -162,35 +191,6 @@
         "CSS3",
         "Lucide",
         "PostgreSQL",
-        "Supabase",
-        "Vercel",
-        "Android",
-        "PWA",
-        "PostCSS"
-      ]
-    },
-    {
-      "name": "el-farm-cafe-and-restaurant",
-      "pushedAt": "2026-11-27T03:38:15Z",
-      "language": "JavaScript",
-      "tech": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Vite",
-        "Tailwind CSS",
-        "React Router",
-        "HTML5",
-        "CSS3",
-        "Lucide",
-        "Three.js",
-        "WebGL",
-        "Swiper",
-        "React Three Fiber",
-        "GSAP",
-        "Framer Motion",
-        "Lenis",
-        "Python",
         "Supabase",
         "Vercel",
         "Android",
