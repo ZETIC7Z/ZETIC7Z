@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-20T16:02:46.183Z",
+  "syncedAt": "2026-12-20T19:55:19.965Z",
   "metrics": {
-    "publicRepos": 52,
-    "originals": 20,
-    "contributions": 2449,
+    "publicRepos": 53,
+    "originals": 21,
+    "contributions": 2450,
     "commits": 2390,
     "stars": 0,
     "followers": 2,
@@ -15,46 +15,46 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 61.641729897175324
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "pct": 20.674288517582056
+      "pct": 47.327598518108196
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 12.219755306104917
+      "pct": 34.41859776446806
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "pct": 14.422060284735972
     },
     {
       "name": "NSIS",
       "color": "#8b949e",
-      "pct": 2.8024845015350923
+      "pct": 1.954969352091849
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 1.3584646484825849
+      "pct": 0.9476436898148622
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 1.0266206129730666
+      "pct": 0.7299286729846628
     },
     {
       "name": "Other (15)",
       "color": "#6e7681",
-      "pct": 0.2766565161469567
+      "pct": 0.1992017177963989
     }
   ],
   "technologies": {
-    "JavaScript": 20,
-    "CSS3": 18,
+    "JavaScript": 21,
+    "CSS3": 19,
     "React": 17,
     "TypeScript": 17,
+    "HTML5": 16,
     "Tailwind CSS": 16,
-    "HTML5": 15,
     "Vercel": 15,
     "Lucide": 14,
     "Vite": 12,
@@ -97,6 +97,16 @@
     "FFmpeg": 1
   },
   "repositories": [
+    {
+      "name": "sidefolio-lp",
+      "pushedAt": "2026-12-20T18:12:22Z",
+      "language": "HTML",
+      "tech": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
     {
       "name": "el-farm-cafe-and-restaurant",
       "pushedAt": "2026-12-16T12:36:36Z",
