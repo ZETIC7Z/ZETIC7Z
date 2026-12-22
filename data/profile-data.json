@@ -1,61 +1,61 @@
 {
-  "syncedAt": "2026-12-22T11:18:45.610Z",
+  "syncedAt": "2026-12-22T19:07:32.815Z",
   "metrics": {
-    "publicRepos": 53,
-    "originals": 21,
-    "contributions": 2450,
+    "publicRepos": 54,
+    "originals": 22,
+    "contributions": 2451,
     "commits": 2390,
     "stars": 0,
     "followers": 2,
     "yearsActive": 1,
     "techCount": 46,
-    "syncedLabel": "Dec 22, 2026"
+    "syncedLabel": "Dec 23, 2026"
   },
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 47.327598518108196
+      "pct": 47.31127575291876
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 34.41859776446806
+      "pct": 34.39158989197835
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 14.422060284735972
+      "pct": 14.400745425495504
     },
     {
       "name": "NSIS",
       "color": "#8b949e",
-      "pct": 1.954969352091849
+      "pct": 1.9520800356047054
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 0.9476436898148622
+      "pct": 0.9510414767129713
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 0.7299286729846628
+      "pct": 0.755463330472036
     },
     {
-      "name": "Other (15)",
+      "name": "Other (16)",
       "color": "#6e7681",
-      "pct": 0.1992017177963989
+      "pct": 0.23780408681766785
     }
   ],
   "technologies": {
-    "JavaScript": 21,
-    "CSS3": 19,
-    "React": 17,
+    "JavaScript": 22,
+    "CSS3": 20,
     "TypeScript": 17,
-    "HTML5": 16,
+    "HTML5": 17,
+    "React": 17,
+    "Vercel": 16,
     "Tailwind CSS": 16,
-    "Vercel": 15,
     "Lucide": 14,
     "Vite": 12,
     "PostCSS": 12,
@@ -74,13 +74,13 @@
     "Next.js": 5,
     "Recharts": 5,
     "Vitest": 5,
+    "Python": 4,
     "React Three Fiber": 4,
     "Supabase": 4,
     "TanStack Query": 4,
     "Express": 4,
     "MongoDB": 4,
     "Lenis": 3,
-    "Python": 3,
     "Android": 3,
     "PostgreSQL": 3,
     "Testing Library": 3,
@@ -97,6 +97,28 @@
     "FFmpeg": 1
   },
   "repositories": [
+    {
+      "name": "antigravity-skills",
+      "pushedAt": "2026-12-22T18:20:44Z",
+      "language": "JavaScript",
+      "tech": [
+        "TypeScript",
+        "JavaScript",
+        "HTML5"
+      ]
+    },
+    {
+      "name": "zeticuz-cebu-flight-3d",
+      "pushedAt": "2026-12-22T18:20:41Z",
+      "language": "JavaScript",
+      "tech": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Python",
+        "Vercel"
+      ]
+    },
     {
       "name": "sidefolio-lp",
       "pushedAt": "2026-12-20T18:12:22Z",
@@ -156,16 +178,6 @@
         "Zod",
         "Vercel",
         "PostCSS"
-      ]
-    },
-    {
-      "name": "antigravity-skills",
-      "pushedAt": "2026-12-14T10:10:19Z",
-      "language": "JavaScript",
-      "tech": [
-        "TypeScript",
-        "JavaScript",
-        "HTML5"
       ]
     },
     {
