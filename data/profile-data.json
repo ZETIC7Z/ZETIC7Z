@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-22T23:47:47.904Z",
+  "syncedAt": "2026-12-23T05:48:11.253Z",
   "metrics": {
-    "publicRepos": 54,
-    "originals": 22,
-    "contributions": 2451,
+    "publicRepos": 55,
+    "originals": 23,
+    "contributions": 2452,
     "commits": 2390,
     "stars": 0,
     "followers": 2,
@@ -15,46 +15,46 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 47.31128971307657
+      "pct": 47.02764469154139
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 34.391580779743634
+      "pct": 34.83138902363995
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 14.40074160994139
+      "pct": 14.277833466709627
     },
     {
       "name": "NSIS",
       "color": "#8b949e",
-      "pct": 1.9520795183907143
+      "pct": 1.9354188160779582
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 0.9510412247294724
+      "pct": 0.9429242322693295
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 0.7554631303080073
+      "pct": 0.7490153671898835
     },
     {
       "name": "Other (16)",
       "color": "#6e7681",
-      "pct": 0.23780402381020982
+      "pct": 0.235774402571858
     }
   ],
   "technologies": {
-    "JavaScript": 22,
+    "JavaScript": 23,
     "CSS3": 20,
+    "HTML5": 18,
+    "Vercel": 17,
     "TypeScript": 17,
-    "HTML5": 17,
     "React": 17,
-    "Vercel": 16,
     "Tailwind CSS": 16,
     "Lucide": 14,
     "Vite": 12,
@@ -64,13 +64,13 @@
     "React Router": 9,
     "Playwright": 8,
     "Node.js": 8,
+    "Three.js": 7,
+    "WebGL": 7,
     "PWA": 7,
     "Zod": 7,
-    "Three.js": 6,
-    "WebGL": 6,
+    "GSAP": 6,
     "Radix UI": 6,
     "JWT Auth": 6,
-    "GSAP": 5,
     "Next.js": 5,
     "Recharts": 5,
     "Vitest": 5,
@@ -85,11 +85,11 @@
     "PostgreSQL": 3,
     "Testing Library": 3,
     "Docker": 3,
+    "Swiper": 2,
     "Cheerio": 2,
     "GitHub Actions": 2,
     "Zustand": 2,
     "HLS.js": 2,
-    "Swiper": 1,
     "Axios": 1,
     "PDF Engine": 1,
     "Leaflet": 1,
@@ -97,6 +97,20 @@
     "FFmpeg": 1
   },
   "repositories": [
+    {
+      "name": "cove-cafe-cebu",
+      "pushedAt": "2026-12-23T04:19:03Z",
+      "language": "HTML",
+      "tech": [
+        "JavaScript",
+        "HTML5",
+        "Three.js",
+        "WebGL",
+        "Swiper",
+        "GSAP",
+        "Vercel"
+      ]
+    },
     {
       "name": "antigravity-skills",
       "pushedAt": "2026-12-22T18:20:44Z",
