@@ -325,5 +325,5 @@
 
   <line x1="24" y1="424" x2="876" y2="424" stroke="#1F2229" stroke-width="1"/>
   <text x="24" y="445" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370">byte-weighted across 23 original repositories</text>
-  <text x="876" y="445" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="end">10 manifests scanned · 76.3MB code · forks excluded</text>
+  <text x="876" y="445" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="end">11 manifests scanned · 76.3MB code · forks excluded</text>
 </svg>
