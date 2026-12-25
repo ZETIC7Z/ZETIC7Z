@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T02:22:18.946Z",
+  "syncedAt": "2026-12-25T10:11:11.616Z",
   "metrics": {
     "publicRepos": 55,
     "originals": 23,
@@ -8,7 +8,7 @@
     "stars": 0,
     "followers": 2,
     "yearsActive": 1,
-    "techCount": 46,
+    "techCount": 37,
     "syncedLabel": "Dec 25, 2026"
   },
   "languages": [
@@ -52,49 +52,40 @@
     "JavaScript": 23,
     "CSS3": 20,
     "HTML5": 18,
-    "Vercel": 17,
-    "TypeScript": 17,
-    "React": 17,
-    "Tailwind CSS": 16,
-    "Lucide": 14,
-    "Vite": 12,
-    "PostCSS": 12,
-    "Framer Motion": 11,
-    "ESLint": 11,
-    "React Router": 9,
-    "Playwright": 8,
-    "Node.js": 8,
-    "Three.js": 7,
-    "WebGL": 7,
-    "PWA": 7,
-    "Zod": 7,
+    "Vercel": 16,
+    "TypeScript": 16,
+    "Tailwind CSS": 12,
+    "React": 7,
+    "Lucide": 7,
     "GSAP": 6,
-    "Radix UI": 6,
-    "JWT Auth": 6,
-    "Next.js": 5,
-    "Recharts": 5,
-    "Vitest": 5,
+    "Three.js": 5,
+    "WebGL": 5,
+    "PostCSS": 5,
     "Python": 4,
-    "React Three Fiber": 4,
-    "Supabase": 4,
-    "TanStack Query": 4,
-    "Express": 4,
-    "MongoDB": 4,
-    "Lenis": 3,
+    "Vite": 4,
     "Android": 3,
+    "PWA": 3,
+    "Next.js": 3,
+    "React Router": 3,
     "PostgreSQL": 3,
-    "Testing Library": 3,
+    "Supabase": 3,
     "Docker": 3,
+    "Node.js": 3,
+    "ESLint": 3,
     "Swiper": 2,
-    "Cheerio": 2,
+    "Zod": 2,
     "GitHub Actions": 2,
-    "Zustand": 2,
-    "HLS.js": 2,
-    "Axios": 1,
+    "Framer Motion": 2,
+    "JWT Auth": 2,
+    "MongoDB": 2,
+    "React Three Fiber": 1,
+    "Radix UI": 1,
     "PDF Engine": 1,
+    "Playwright": 1,
+    "Lenis": 1,
     "Leaflet": 1,
-    "Socket.IO": 1,
-    "FFmpeg": 1
+    "Express": 1,
+    "Socket.IO": 1
   },
   "repositories": [
     {
@@ -148,28 +139,19 @@
       "pushedAt": "2026-12-16T12:36:36Z",
       "language": "JavaScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
         "Tailwind CSS",
-        "React Router",
         "HTML5",
         "CSS3",
-        "Lucide",
         "Three.js",
         "WebGL",
         "Swiper",
-        "React Three Fiber",
         "GSAP",
-        "Framer Motion",
-        "Lenis",
         "Python",
-        "Supabase",
         "Vercel",
         "Android",
-        "PWA",
-        "PostCSS"
+        "PWA"
       ]
     },
     {
@@ -239,26 +221,12 @@
       "pushedAt": "2026-11-27T03:36:46Z",
       "language": "TypeScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
         "Tailwind CSS",
-        "Radix UI",
-        "React Router",
-        "TanStack Query",
         "HTML5",
         "CSS3",
-        "Lucide",
-        "Framer Motion",
-        "Recharts",
-        "Zod",
-        "Vercel",
-        "Playwright",
-        "Vitest",
-        "Testing Library",
-        "ESLint",
-        "PostCSS"
+        "Vercel"
       ]
     },
     {
@@ -266,29 +234,8 @@
       "pushedAt": "2026-11-27T03:36:42Z",
       "language": "JavaScript",
       "tech": [
-        "React",
-        "TypeScript",
         "JavaScript",
-        "Vite",
-        "Tailwind CSS",
-        "Radix UI",
-        "React Router",
-        "TanStack Query",
-        "Lucide",
-        "Framer Motion",
-        "Recharts",
-        "Node.js",
-        "Express",
-        "JWT Auth",
-        "Zod",
-        "MongoDB",
-        "Vercel",
-        "PWA",
-        "Playwright",
-        "Vitest",
-        "Testing Library",
-        "ESLint",
-        "PostCSS"
+        "Vercel"
       ]
     },
     {
@@ -296,31 +243,12 @@
       "pushedAt": "2026-11-27T03:36:37Z",
       "language": "TypeScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
         "Tailwind CSS",
-        "Radix UI",
-        "React Router",
-        "TanStack Query",
         "HTML5",
         "CSS3",
-        "Lucide",
-        "Framer Motion",
-        "Recharts",
-        "Node.js",
-        "Express",
-        "JWT Auth",
-        "Zod",
-        "MongoDB",
-        "Vercel",
-        "PWA",
-        "Playwright",
-        "Vitest",
-        "Testing Library",
-        "ESLint",
-        "PostCSS"
+        "Vercel"
       ]
     },
     {
@@ -328,22 +256,12 @@
       "pushedAt": "2026-11-27T03:36:34Z",
       "language": "TypeScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
-        "Tailwind CSS",
-        "Radix UI",
-        "TanStack Query",
         "CSS3",
-        "Lucide",
-        "Framer Motion",
-        "Recharts",
-        "Zod",
         "PostgreSQL",
         "Supabase",
-        "Vercel",
-        "ESLint"
+        "Vercel"
       ]
     },
     {
@@ -354,13 +272,8 @@
         "JavaScript",
         "HTML5",
         "CSS3",
-        "Node.js",
-        "Express",
-        "Axios",
-        "Cheerio",
         "Docker",
-        "GitHub Actions",
-        "ESLint"
+        "GitHub Actions"
       ]
     },
     {
@@ -379,28 +292,13 @@
       "pushedAt": "2026-11-27T03:36:17Z",
       "language": "TypeScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
         "Tailwind CSS",
-        "React Router",
-        "Zustand",
         "HTML5",
         "CSS3",
-        "Lucide",
-        "Framer Motion",
-        "Node.js",
-        "Cheerio",
-        "JWT Auth",
-        "HLS.js",
         "Vercel",
-        "Docker",
-        "PWA",
-        "Playwright",
-        "Vitest",
-        "ESLint",
-        "PostCSS"
+        "Docker"
       ]
     },
     {
@@ -408,25 +306,14 @@
       "pushedAt": "2026-11-27T03:36:11Z",
       "language": "TypeScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
         "Tailwind CSS",
-        "React Router",
-        "Zustand",
         "HTML5",
         "CSS3",
-        "JWT Auth",
-        "HLS.js",
         "Vercel",
         "Docker",
-        "GitHub Actions",
-        "PWA",
-        "Playwright",
-        "Vitest",
-        "ESLint",
-        "PostCSS"
+        "GitHub Actions"
       ]
     },
     {
@@ -434,22 +321,9 @@
       "pushedAt": "2026-11-27T03:36:06Z",
       "language": "TypeScript",
       "tech": [
-        "React",
-        "Next.js",
         "TypeScript",
         "JavaScript",
-        "Tailwind CSS",
-        "Radix UI",
-        "CSS3",
-        "Lucide",
-        "Three.js",
-        "WebGL",
-        "React Three Fiber",
-        "Framer Motion",
-        "Recharts",
-        "Zod",
-        "Vercel",
-        "PostCSS"
+        "CSS3"
       ]
     },
     {
@@ -457,19 +331,10 @@
       "pushedAt": "2026-11-27T03:36:00Z",
       "language": "TypeScript",
       "tech": [
-        "React",
-        "Next.js",
         "TypeScript",
         "JavaScript",
         "CSS3",
-        "Three.js",
-        "WebGL",
-        "React Three Fiber",
-        "Framer Motion",
-        "Node.js",
-        "Vercel",
-        "Playwright",
-        "ESLint"
+        "Vercel"
       ]
     },
     {
@@ -572,18 +437,11 @@
       "pushedAt": "2026-11-27T03:35:37Z",
       "language": "TypeScript",
       "tech": [
-        "React",
         "TypeScript",
         "JavaScript",
-        "Vite",
-        "Tailwind CSS",
         "HTML5",
         "CSS3",
-        "Framer Motion",
-        "Lenis",
-        "FFmpeg",
-        "Vercel",
-        "Playwright"
+        "Vercel"
       ]
     }
   ]
