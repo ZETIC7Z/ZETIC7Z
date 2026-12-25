@@ -154,7 +154,7 @@
       </g>
 
       <!-- Tags & Bottom Meta -->
-      <text x="42" y="566" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">Three.js · WebGL · Swiper · GSAP</text>
+      <text x="42" y="566" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">Three.js · WebGL · Swiper · React Three Fiber</text>
       <line x1="42" y1="577" x2="424" y2="577" stroke="#1F2229" stroke-width="1"/>
       <rect x="42" y="586" width="85" height="20" rx="10" fill="#121418" stroke="#2A2F3B"/>
       <text x="84.5" y="599.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#F5E56B" text-anchor="middle">JavaScript</text>
@@ -185,7 +185,7 @@
       </g>
 
       <!-- Tags & Bottom Meta -->
-      <text x="476" y="566" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">Next.js · Three.js · WebGL · React Three Fiber</text>
+      <text x="476" y="566" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">JavaScript</text>
       <line x1="476" y1="577" x2="858" y2="577" stroke="#1F2229" stroke-width="1"/>
       <rect x="476" y="586" width="85" height="20" rx="10" fill="#121418" stroke="#2A2F3B"/>
       <text x="518.5" y="599.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#F5E56B" text-anchor="middle">JavaScript</text>
@@ -216,7 +216,7 @@
       </g>
 
       <!-- Tags & Bottom Meta -->
-      <text x="42" y="758" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">Next.js · Zod · React · Tailwind CSS</text>
+      <text x="42" y="758" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">JavaScript</text>
       <line x1="42" y1="769" x2="424" y2="769" stroke="#1F2229" stroke-width="1"/>
       <rect x="42" y="778" width="85" height="20" rx="10" fill="#121418" stroke="#2A2F3B"/>
       <text x="84.5" y="791.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#F5E56B" text-anchor="middle">JavaScript</text>
@@ -247,7 +247,7 @@
       </g>
 
       <!-- Tags & Bottom Meta -->
-      <text x="476" y="758" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">PostgreSQL · Supabase · Android · PWA</text>
+      <text x="476" y="758" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC">PostgreSQL · Android · PWA · Tailwind CSS</text>
       <line x1="476" y1="769" x2="858" y2="769" stroke="#1F2229" stroke-width="1"/>
       <rect x="476" y="778" width="85" height="20" rx="10" fill="#121418" stroke="#2A2F3B"/>
       <text x="518.5" y="791.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#5B9EEB" text-anchor="middle">TypeScript</text>
