@@ -294,24 +294,24 @@
       </g>
       <g class="sp-item sp-item-2-3">
         <style>/*<![CDATA[*/
-          .sp-item-2-3:hover rect { stroke: #E2E8F0; fill: #E2E8F0; fill-opacity: 0.14; }
-          .sp-item-2-3:hover .p-name { fill: #E2E8F0; }
+          .sp-item-2-3:hover rect { stroke: #60A5FA; fill: #60A5FA; fill-opacity: 0.14; }
+          .sp-item-2-3:hover .p-name { fill: #60A5FA; }
           .sp-item-2-3:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="614" y="265" width="132" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="625" cy="276.5" r="3" fill="#E2E8F0"/>
-        <text class="p-name" x="634" y="280.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Express</text>
-        <text class="p-cnt" x="736" y="280.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
+        <rect x="614" y="265" width="126" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="625" cy="276.5" r="3" fill="#60A5FA"/>
+        <text class="p-name" x="634" y="280.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Python</text>
+        <text class="p-cnt" x="730" y="280.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">5 repos</text>
       </g>
       <g class="sp-item sp-item-2-4">
         <style>/*<![CDATA[*/
-          .sp-item-2-4:hover rect { stroke: #60A5FA; fill: #60A5FA; fill-opacity: 0.14; }
-          .sp-item-2-4:hover .p-name { fill: #60A5FA; }
+          .sp-item-2-4:hover rect { stroke: #E2E8F0; fill: #E2E8F0; fill-opacity: 0.14; }
+          .sp-item-2-4:hover .p-name { fill: #E2E8F0; }
           .sp-item-2-4:hover .p-cnt { fill: #F3F4F6; }
         /*]]>*/</style>
-        <rect x="752" y="265" width="126" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
-        <circle cx="763" cy="276.5" r="3" fill="#60A5FA"/>
-        <text class="p-name" x="772" y="280.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Python</text>
+        <rect x="746" y="265" width="132" height="23" rx="6" fill="#15181E" stroke="#232732" stroke-width="1"/>
+        <circle cx="757" cy="276.5" r="3" fill="#E2E8F0"/>
+        <text class="p-name" x="766" y="280.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#E5E7EB">Express</text>
         <text class="p-cnt" x="868" y="280.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">4 repos</text>
       </g>
       <g class="sp-item sp-item-2-5">
@@ -536,5 +536,5 @@
         <text class="p-cnt" x="396" y="549.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B929E" text-anchor="end">3 repos</text>
       </g>
     <line x1="1" y1="571" x2="899" y2="571" stroke="#1F2229" stroke-width="1"/>
-  <text x="450" y="597" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="middle">Auto-detected from 344 dependency signals · Hover any technology to illuminate brand color</text>
+  <text x="450" y="597" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6370" text-anchor="middle">Auto-detected from 345 dependency signals · Hover any technology to illuminate brand color</text>
 </svg>
